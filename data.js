@@ -763,6 +763,55 @@ const projekti = [
         backendRazina: null,
 
         deploy: "https://chess-openings-alpha.vercel.app/"
+    },
+    {
+        naziv: "Daughters of the Stars",
+        opis: "Dvojezična (EN/HR) stranica uz SF serijal „Kćeri zvijezda“: naslovnice i opisi knjiga, odlomci za čitanje, likovi te interaktivna vremenska linija na kojoj se likovi pale i gase na karti dok se klizačem ili gumbom Play kreće kroz vrijeme. Tamna i svijetla tema, bez frameworka.",
+
+        tehnologije: [
+            "HTML",
+            "CSS",
+            "JavaScript",
+            "SVG"
+        ],
+
+        technologyGroups: [
+            {
+                naziv: "",
+                udioTehnologija: [
+                    {
+                        naziv: "JavaScript",
+                        postotak: 45.2,
+                        klasa: "tech-js"
+                    },
+                    {
+                        naziv: "HTML",
+                        postotak: 28.4,
+                        klasa: "tech-html"
+                    },
+                    {
+                        naziv: "CSS",
+                        postotak: 26.4,
+                        klasa: "tech-css"
+                    }
+                ]
+            }
+        ],
+
+        kategorija: "Book Series Website / Interactive Timeline",
+
+        slika: ["images/Daughters-hero-img.webp", "images/Daughters-follow-img.webp"],
+
+        status: "u izradi",
+        statusKlasa: "active",
+
+        pocetak: "2026-12-19",
+        kraj: null,
+
+        frontendRazina: 3,
+        backendRazina: null,
+
+        deploy: ""
     }
 ];
 
