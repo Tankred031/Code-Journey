@@ -811,7 +811,7 @@ const projekti = [
         frontendRazina: 3,
         backendRazina: null,
 
-        deploy: ""
+        deploy: "https://daughtersofthestars-marketingstrani.vercel.app/"
     }
 ];
 
